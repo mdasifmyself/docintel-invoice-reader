@@ -5,6 +5,14 @@ DocIntel reads invoices and receipts and turns them into checked data.
 - **Live:** https://docintel.asifmyself.xyz (a shared test space with sample invoices; please upload nothing private)
 - **Case study:** https://asifmyself.xyz/case-studies/docintel-invoice-reader
 
+<!-- demo-video:start -->
+## Watch the demo
+
+https://github.com/user-attachments/assets/393559d9-cc31-4264-8e96-99a4b1bd781a
+
+2:30 minutes, English, with subtitles. In full HD: [Vimeo](https://vimeo.com/1257584060) · [YouTube](https://youtu.be/--heHWi5odE)
+<!-- demo-video:end -->
+
 You upload files: PDFs, scans, phone photos, TIFF, Excel or CSV. DocIntel finds every invoice, pulls out the
 important values with AI, and **proves each value against the document**. It checks the maths, finds duplicates and
 differences between documents, and sends only the unsure cases to a person. Everything can be searched and exported
